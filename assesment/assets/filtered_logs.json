@@ -1,0 +1,176 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1781340530.102][INFO]: [424c1f16846bad991092bf2284473798] COMMAND InitSession {\"capabilities\": {\"firstMatch\": [ {\"browserName\": \"chrome\",\"goog:chromeOptions\": {\"args\": [ \"--remote-allow-origins=*\" ],\"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"extensions\": [  ]},\"goog:loggingPrefs\": {\"browser\": \"ALL\",\"driver\": \"ALL\"}} ]}}",
+            "RESPONSE": "[1781340530.734][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE InitSession {\"capabilities\": {\"acceptInsecureCerts\": false,\"browserName\": \"chrome\",\"browserVersion\": \"148.0.7778.218\",\"chrome\": {\"chromedriverVersion\": \"148.0.7778.178 (d096af1c9e98c45c3596e59620622b1a049bfecb-refs/branch-heads/7778@{#3196})\",\"userDataDir\": \"C:\\\\Users\\\\adilm\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir30688_1449232621\"},\"fedcm:accounts\": true,\"goog:chromeOptions\": {\"debuggerAddress\": \"localhost:52151\"},\"goog:processID\": 33044,\"networkConnectionEnabled\": false,\"pageLoadStrategy\": \"normal\",\"platformName\": \"windows\",\"proxy\": {},\"setWindowRect\": true,\"strictFileInteractability\": false,\"timeouts\": {\"implicit\": 0,\"pageLoad\": 300000,\"script\": 30000},\"unhandledPromptBehavior\": \"dismiss and notify\",\"webauthn:extension:credBlob\": true,\"webauthn:extension:largeBlob\": true,\"webauthn:extension:minPinLength\": true,\"webauthn:extension:prf\": true,\"~~~\": \"...\"},\"sessionId\": \"424c1f16846bad991092bf2284473798\"}"
+        },
+        {
+            "COMMAND": "[1781340531.101][INFO]: [424c1f16846bad991092bf2284473798] COMMAND MaximizeWindow {}",
+            "RESPONSE": "[1781340531.134][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE MaximizeWindow {\"height\": 832,\"width\": 1552,\"x\": -7,\"y\": -7}"
+        },
+        {
+            "COMMAND": "[1781340531.194][INFO]: [424c1f16846bad991092bf2284473798] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1781340537.469][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1781340537.496][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'Reject all')]\"}",
+            "RESPONSE": "[1781340537.517][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340537.532][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'No thanks')]\"}",
+            "RESPONSE": "[1781340537.569][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340537.580][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[@aria-label='Dismiss']\"}",
+            "RESPONSE": "[1781340537.618][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340537.626][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//tp-yt-paper-dialog//button[contains(@class,'close')]\"}",
+            "RESPONSE": "[1781340537.644][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340539.662][INFO]: [424c1f16846bad991092bf2284473798] COMMAND GetUrl {}",
+            "RESPONSE": "[1781340539.670][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE GetUrl \"https://www.youtube.com/\""
+        },
+        {
+            "COMMAND": "[1781340539.689][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//ytd-guide-renderer//a[contains(@href,'/about')] | //yt-simple-endpoint[contains(@href,'/about')] | //a[@href='/about']\"}",
+            "RESPONSE": "[1781340539.738][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.7825431BD6B0613E8860E190761BB70B.e.25\"}"
+        },
+        {
+            "COMMAND": "[1781340540.271][INFO]: [424c1f16846bad991092bf2284473798] COMMAND ClickElement {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.7825431BD6B0613E8860E190761BB70B.e.25\"}",
+            "RESPONSE": "[1781340545.246][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1781340548.278][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-text-inline-expander-renderer//yt-formatted-string\"}",
+            "RESPONSE": "[1781340548.318][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340548.322][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//div[@id='description']//yt-formatted-string\"}",
+            "RESPONSE": "[1781340548.339][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340548.343][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[@id='content']//p\"}",
+            "RESPONSE": "[1781340548.360][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340548.364][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//main//h1\"}",
+            "RESPONSE": "[1781340548.379][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.BCBD7AF0FC353F398805D648572964E9.e.44\"} ]"
+        },
+        {
+            "COMMAND": "[1781340548.383][INFO]: [424c1f16846bad991092bf2284473798] COMMAND GetElementText {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.BCBD7AF0FC353F398805D648572964E9.e.44\"}",
+            "RESPONSE": "[1781340548.407][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE GetElementText \"About YouTube\""
+        },
+        {
+            "COMMAND": "[1781340548.411][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//main//p\"}",
+            "RESPONSE": "[1781340548.426][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.BCBD7AF0FC353F398805D648572964E9.e.45\"} ]"
+        },
+        {
+            "COMMAND": "[1781340548.430][INFO]: [424c1f16846bad991092bf2284473798] COMMAND GetElementText {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.BCBD7AF0FC353F398805D648572964E9.e.45\"}",
+            "RESPONSE": "[1781340548.440][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE GetElementText \"Our mission is to give everyone a voice and show them the world.\\n\\nWe believe that everyone deserves to have a voice, and that the world is a better place when we listen, share and build community t...\""
+        },
+        {
+            "COMMAND": "[1781340548.444][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//h1[contains(@class,'heading')]\"}",
+            "RESPONSE": "[1781340548.459][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340548.466][INFO]: [424c1f16846bad991092bf2284473798] COMMAND Navigate {\"url\": \"https://www.youtube.com/feed/storefront\"}",
+            "RESPONSE": "[1781340556.102][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1781340556.289][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'Reject all')]\"}",
+            "RESPONSE": "[1781340556.337][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340556.340][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'No thanks')]\"}",
+            "RESPONSE": "[1781340556.383][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340556.387][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[@aria-label='Dismiss']\"}",
+            "RESPONSE": "[1781340556.419][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340556.424][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//tp-yt-paper-dialog//button[contains(@class,'close')]\"}",
+            "RESPONSE": "[1781340556.476][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340559.499][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//ytd-shelf-renderer[.//span[contains(text(),'Top selling') or contains(text(),'Top Selling')]]\"}",
+            "RESPONSE": "[1781340559.520][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.161\"}"
+        },
+        {
+            "COMMAND": "[1781340560.993][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindChildElements {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.161\",\"using\": \"xpath\",\"value\": \".//button[@aria-label='Next' or @id='button'] | ancestor::ytd-shelf-renderer//div[@id='right-arrow']//button | .//div[@id='right-arrow']//button\"}",
+            "RESPONSE": "[1781340561.031][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindChildElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.329\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.324\"} ]"
+        },
+        {
+            "COMMAND": "[1781340563.567][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindChildElements {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.161\",\"using\": \"xpath\",\"value\": \".//ytd-grid-movie-renderer\"}",
+            "RESPONSE": "[1781340563.619][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindChildElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.330\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.331\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.332\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.333\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.334\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.335\"} ]"
+        },
+        {
+            "COMMAND": "[1781340564.101][INFO]: [424c1f16846bad991092bf2284473798] COMMAND GetElementText {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.796FF4E77DD85F8FC5A3F799C7D484EE.e.335\"}",
+            "RESPONSE": "[1781340564.133][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE GetElementText \"2:14:30\\nLee Cronin's The Mummy\\nHorror \u2022 2026\\nBuy or rent\\nA\""
+        },
+        {
+            "COMMAND": "[1781340564.141][INFO]: [424c1f16846bad991092bf2284473798] COMMAND Navigate {\"url\": \"https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ\"}",
+            "RESPONSE": "[1781340570.577][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1781340570.651][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'Reject all')]\"}",
+            "RESPONSE": "[1781340570.818][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340570.822][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'No thanks')]\"}",
+            "RESPONSE": "[1781340571.004][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340571.008][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[@aria-label='Dismiss']\"}",
+            "RESPONSE": "[1781340571.161][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340571.165][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//tp-yt-paper-dialog//button[contains(@class,'close')]\"}",
+            "RESPONSE": "[1781340571.262][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340575.279][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//body\"}",
+            "RESPONSE": "[1781340575.413][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.371\"}"
+        },
+        {
+            "COMMAND": "[1781340575.417][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//ytd-grid-playlist-renderer | //ytd-lockup-renderer | //ytd-rich-item-renderer\"}",
+            "RESPONSE": "[1781340575.459][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.372\"}"
+        },
+        {
+            "COMMAND": "[1781340575.463][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-grid-playlist-renderer | //ytd-lockup-renderer | //ytd-rich-item-renderer\"}",
+            "RESPONSE": "[1781340575.525][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.372\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.373\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.374\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.375\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.376\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.377\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.378\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.379\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.380\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.381\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.382\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.383\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.384\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.385\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.386\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.387\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.388\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.389\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.390\"}, \"...\" ]"
+        },
+        {
+            "COMMAND": "[1781340577.479][INFO]: [424c1f16846bad991092bf2284473798] COMMAND GetElementText {\"id\": \"f.8F298164CA99B3857C6F3B9D532421BF.d.032CFF9A34CAF892E972DBAEA058B404.e.375\"}",
+            "RESPONSE": "[1781340577.872][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE GetElementText \"50 songs\\nTollywood Hitlist\\nYour one stop shop for today\u2019s biggest Telugu hits! #telugu #top #hits\""
+        },
+        {
+            "COMMAND": "[1781340577.877][INFO]: [424c1f16846bad991092bf2284473798] COMMAND Navigate {\"url\": \"https://www.youtube.com/feed/news\"}",
+            "RESPONSE": "[1781340581.988][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1781340582.930][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'Reject all')]\"}",
+            "RESPONSE": "[1781340583.095][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340583.100][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(., 'No thanks')]\"}",
+            "RESPONSE": "[1781340583.137][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340583.141][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[@aria-label='Dismiss']\"}",
+            "RESPONSE": "[1781340583.172][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340583.176][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//tp-yt-paper-dialog//button[contains(@class,'close')]\"}",
+            "RESPONSE": "[1781340583.208][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1781340585.222][INFO]: [424c1f16846bad991092bf2284473798] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-video-with-context-renderer\"}",
+            "RESPONSE": "[1781340585.261][INFO]: [424c1f16846bad991092bf2284473798] RESPONSE FindElements [  ]"
+        }
+    ]
+}

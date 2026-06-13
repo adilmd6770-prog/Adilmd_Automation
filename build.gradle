@@ -18,13 +18,14 @@ repositories {
 }
 
 dependencies {
-
     testImplementation 'org.testng:testng:6.9.10'
 
-    // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
+    // Selenium
     implementation 'org.seleniumhq.selenium:selenium-java:4.21.0'
-    implementation 'org.apache.poi:poi-ooxml:4.1.2'
-
+    
+    // Apache POI (Keep matching 5.2.5 versions)
+    implementation 'org.apache.poi:poi:5.2.5'
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
 }
 
 buildDir = 'build'

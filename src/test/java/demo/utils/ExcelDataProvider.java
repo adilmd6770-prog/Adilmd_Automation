@@ -1,16 +1,54 @@
 package demo.utils;
 
+import java.io.File;
 import org.testng.annotations.DataProvider;
 
 public class ExcelDataProvider {
 
-    @DataProvider(name = "excelData")
-    public static Object[][] excelData() {
-        String fileLocation = System.getProperty("user.dir")+"/src/test/resources/data.xlsx";
-        System.out.println("Fetching excel file from "+fileLocation);
-        return ExcelReaderUtil.readExcelData(fileLocation);
-    }
-    public static void main(String args[]){
-        excelData();
+    @DataProvider(name = "searchTermsProvider")
+    public Object[][] searchTermsProvider() {
+
+        String excelPath =
+                "src" + File.separator +
+                "test" + File.separator +
+                "resources" + File.separator +
+                "data.xlsx";
+
+        File file = new File(excelPath);
+
+        if (!file.exists()) {
+            System.out.println("Excel file not found. Using default data.");
+
+            return new Object[][]{
+                    {"Music"},
+                    {"Movies"},
+                    {"News"}
+            };
+        }
+
+        try {
+            Object[][] data = ExcelReaderUtil.readExcelData(excelPath);
+
+            if (data == null || data.length == 0) {
+                System.out.println("Excel empty. Using default data.");
+
+                return new Object[][]{
+                        {"Music"},
+                        {"Movies"},
+                        {"News"}
+                };
+            }
+
+            return data;
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+            return new Object[][]{
+                    {"Music"},
+                    {"Movies"},
+                    {"News"}
+            };
+        }
     }
 }
